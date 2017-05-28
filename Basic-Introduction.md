@@ -1,4 +1,4 @@
-# What Is gStore
+# What is gStore
 
 gStore is a graph-based RDF data management system(or what is commonly called a “triple store”) that maintains the graph structure of the original RDF data. Its data model is a labeled, directed multi edge graph, where each vertex corresponds to a subject or an object.  
 
